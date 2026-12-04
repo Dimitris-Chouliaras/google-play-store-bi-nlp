@@ -30,7 +30,7 @@ The workflow is organized into four modular layers:
    * Lexicon-based sentiment and emotion analysis (**Syuzhet**, **NRC**, **TextBlob**) and geographic simulation (`locations.csv`).
 2. **Layer 2 — Relational Data Warehouse (`02_mysql_data_warehouse/`):**
    * **MySQL** Star Schema design (`fact_reviews`, `dim_apps`, `dim_locations`, `dim_sentiment_types`).
-   * Automated ELT staging/loading scripts and B-Tree index optimization for analytical queries.
+   * Automated ETL staging/loading scripts and B-Tree index optimization for analytical queries.
 3. **Layer 3 — Business Intelligence & Visual Analytics (`03_powerbi_dashboards/`):**
    * **Power BI** data modeling and custom **DAX** KPIs across 4 interactive dashboards (Overview & Free vs. Paid comparison, Geographic distribution, Rating/Install drivers, and Multi-app benchmarking).
 4. **Layer 4 — Predictive Modeling & Web App (`04_python_ml_streamlit/`):**
