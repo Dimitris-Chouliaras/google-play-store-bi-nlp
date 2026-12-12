@@ -128,7 +128,7 @@ tab1, tab2 = st.tabs(["✍️ Γρήγορη Δοκιμή", "📁 Μαζική �
 # ----- ΚΑΡΤΕΛΑ 1: ΓΡΗΓΟΡΗ ΔΟΚΙΜΗ -----
 with tab1:
     st.subheader("Ανάλυση Μεμονωμένου Κειμένου")
-    user_input = st.text_area("Πληκτρολόγησε μια κριτική στα Αγγλικά (π.χ. 'I do not like this app'):", height=120)
+    user_input = st.text_area("Πληκτρολόγησε μια κριτική στα Αγγλικά (π.χ. 'Great app, very smooth):'):", height=120)
     
     if "analyze_clicked" not in st.session_state:
         st.session_state.analyze_clicked = False
